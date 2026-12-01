@@ -1,0 +1,68 @@
+
+{% extends "base.html" %}
+
+{% block title %}Add New User{% endblock %}
+
+{% block content %}
+
+<div class="eyebrow">ADMIN CONTROL</div>
+<h2 class="section-title mb-4">Create Candidate / Recruiter Account</h2>
+
+<div class="form-panel" style="max-width: 650px;">
+
+    <form method="POST">
+
+        <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input
+                type="text"
+                name="name"
+                class="form-control"
+                placeholder="Enter full name"
+                required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input
+                type="email"
+                name="email"
+                class="form-control"
+                placeholder="Enter email address"
+                required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input
+                type="password"
+                name="password"
+                class="form-control"
+                placeholder="Minimum 8 characters"
+                minlength="8"
+                required>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Select User Role</label>
+            <select name="role" class="form-select" required>
+                <option value="">Select role</option>
+                <option value="candidate">Candidate / Job Seeker</option>
+                <option value="recruiter">Recruiter / Employer</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Create Account
+        </button>
+
+        <a href="{{ url_for('admin.users') }}"
+           class="btn btn-outline-secondary">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}

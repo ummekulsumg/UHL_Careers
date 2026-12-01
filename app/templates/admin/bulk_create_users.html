@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Bulk Add Users{% endblock %}
+
+{% block content %}
+<div class="eyebrow">ADMIN CONTROL</div>
+<h2 class="section-title mb-4">Bulk Add Candidates &amp; Recruiters</h2>
+
+<div class="form-panel" style="max-width: 680px;">
+  <form method="post" enctype="multipart/form-data">
+    <h5 class="mb-2">Option 1: Paste Multiple Users Directly</h5>
+    <p class="text-muted small mb-2">
+      Enter one person per line in the format: <code>Name, Email, Password (min 8 chars), Role (candidate or recruiter)</code>
+    </p>
+    <div class="mb-4">
+      <textarea name="bulk_text"
+                class="form-control"
+                rows="6"
+                placeholder="Rahul Sharma, rahul@example.com, Pass12345, candidate&#10;Priya Nair, priya@company.com, Recruit99, recruiter&#10;Amit Verma, amit@example.com, Secure123, candidate"></textarea>
+    </div>
+
+    <hr class="my-4">
+
+    <h5 class="mb-2">Option 2: Upload a CSV File</h5>
+    <p class="text-muted small mb-2">
+      Upload a <strong>.csv</strong> file with headers: <code>name,email,password,role</code>
+    </p>
+    <div class="mb-4">
+      <input type="file" name="csv_file" class="form-control" accept=".csv">
+    </div>
+
+    <div class="d-flex gap-2">
+      <button type="submit" class="btn btn-primary">Create All Accounts</button>
+      <a href="{{ url_for('admin.dashboard') }}" class="btn btn-outline-secondary">Cancel</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

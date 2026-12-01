@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+instance/
+uploads/resumes/*
+!uploads/resumes/.gitkeep
+uploads/company_logos/*
+!uploads/company_logos/.gitkeep

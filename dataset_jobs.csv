@@ -1,0 +1,165 @@
+company,location,category,job_title,job_type,skills,salary_range,experience
+Northstar Labs,Bengaluru,Software Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Northstar Labs,Bengaluru,Software Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Northstar Labs,Bengaluru,Software Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Northstar Labs,Bengaluru,Software Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Northstar Labs,Bengaluru,Software Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Northstar Labs,Bengaluru,Software Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Northstar Labs,Bengaluru,Software Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Northstar Labs,Bengaluru,Software Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Northstar Labs,Bengaluru,Software Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Northstar Labs,Bengaluru,Software Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Northstar Labs,Bengaluru,Software Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Northstar Labs,Bengaluru,Software Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Mosaic Finance,Mumbai,Data Science,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Mosaic Finance,Mumbai,Data Science,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Mosaic Finance,Mumbai,Data Science,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Mosaic Finance,Mumbai,Data Science,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Mosaic Finance,Mumbai,Data Science,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Mosaic Finance,Mumbai,Data Science,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Mosaic Finance,Mumbai,Data Science,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Mosaic Finance,Mumbai,Data Science,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Mosaic Finance,Mumbai,Data Science,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Mosaic Finance,Mumbai,Data Science,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Mosaic Finance,Mumbai,Data Science,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Mosaic Finance,Mumbai,Data Science,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+GreenGrid Energy,Hyderabad,Web Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+GreenGrid Energy,Hyderabad,Web Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+GreenGrid Energy,Hyderabad,Web Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+GreenGrid Energy,Hyderabad,Web Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+GreenGrid Energy,Hyderabad,Web Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+GreenGrid Energy,Hyderabad,Web Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+GreenGrid Energy,Hyderabad,Web Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+GreenGrid Energy,Hyderabad,Web Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+GreenGrid Energy,Hyderabad,Web Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+GreenGrid Energy,Hyderabad,Web Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+GreenGrid Energy,Hyderabad,Web Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+GreenGrid Energy,Hyderabad,Web Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Pixel & Co,Pune,UI/UX Design,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Pixel & Co,Pune,UI/UX Design,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Pixel & Co,Pune,UI/UX Design,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Pixel & Co,Pune,UI/UX Design,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Pixel & Co,Pune,UI/UX Design,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Pixel & Co,Pune,UI/UX Design,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Pixel & Co,Pune,UI/UX Design,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Pixel & Co,Pune,UI/UX Design,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Pixel & Co,Pune,UI/UX Design,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Pixel & Co,Pune,UI/UX Design,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Pixel & Co,Pune,UI/UX Design,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Pixel & Co,Pune,UI/UX Design,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+CloudHarbor,Remote,Database,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+CloudHarbor,Remote,Database,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+CloudHarbor,Remote,Database,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+CloudHarbor,Remote,Database,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+BluePeak Technologies,Bengaluru,Software Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+BluePeak Technologies,Bengaluru,Software Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+BluePeak Technologies,Bengaluru,Software Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+BluePeak Technologies,Bengaluru,Software Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+BluePeak Technologies,Bengaluru,Software Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+BluePeak Technologies,Bengaluru,Software Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+BluePeak Technologies,Bengaluru,Software Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+BluePeak Technologies,Bengaluru,Software Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+BluePeak Technologies,Bengaluru,Software Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+BluePeak Technologies,Bengaluru,Software Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+BluePeak Technologies,Bengaluru,Software Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+BluePeak Technologies,Bengaluru,Software Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Aster HealthTech,Chennai,Web Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Aster HealthTech,Chennai,Web Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Aster HealthTech,Chennai,Web Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Aster HealthTech,Chennai,Web Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Aster HealthTech,Chennai,Web Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Aster HealthTech,Chennai,Web Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Aster HealthTech,Chennai,Web Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Aster HealthTech,Chennai,Web Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Aster HealthTech,Chennai,Web Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Aster HealthTech,Chennai,Web Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Aster HealthTech,Chennai,Web Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Aster HealthTech,Chennai,Web Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+BrightPath Learning,Mysuru,Web Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+BrightPath Learning,Mysuru,Web Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+BrightPath Learning,Mysuru,Web Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+BrightPath Learning,Mysuru,Web Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+BrightPath Learning,Mysuru,Web Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+BrightPath Learning,Mysuru,Web Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+BrightPath Learning,Mysuru,Web Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+BrightPath Learning,Mysuru,Web Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+BrightPath Learning,Mysuru,Web Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+BrightPath Learning,Mysuru,Web Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+BrightPath Learning,Mysuru,Web Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+BrightPath Learning,Mysuru,Web Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Nova Retail Systems,Mumbai,Data Science,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Nova Retail Systems,Mumbai,Data Science,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Nova Retail Systems,Mumbai,Data Science,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Nova Retail Systems,Mumbai,Data Science,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Nova Retail Systems,Mumbai,Data Science,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Nova Retail Systems,Mumbai,Data Science,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Nova Retail Systems,Mumbai,Data Science,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Nova Retail Systems,Mumbai,Data Science,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Nova Retail Systems,Mumbai,Data Science,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Nova Retail Systems,Mumbai,Data Science,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Nova Retail Systems,Mumbai,Data Science,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Nova Retail Systems,Mumbai,Data Science,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Orbit Mobility,Pune,Software Development,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Orbit Mobility,Pune,Software Development,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Orbit Mobility,Pune,Software Development,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Orbit Mobility,Pune,Software Development,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Orbit Mobility,Pune,Software Development,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Orbit Mobility,Pune,Software Development,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Orbit Mobility,Pune,Software Development,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Orbit Mobility,Pune,Software Development,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Orbit Mobility,Pune,Software Development,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Orbit Mobility,Pune,Software Development,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Orbit Mobility,Pune,Software Development,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Orbit Mobility,Pune,Software Development,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+Silverline Consulting,Hyderabad,Cybersecurity,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Silverline Consulting,Hyderabad,Cybersecurity,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Silverline Consulting,Hyderabad,Cybersecurity,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Silverline Consulting,Hyderabad,Cybersecurity,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Silverline Consulting,Hyderabad,Cybersecurity,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Silverline Consulting,Hyderabad,Cybersecurity,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Silverline Consulting,Hyderabad,Cybersecurity,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Silverline Consulting,Hyderabad,Cybersecurity,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Silverline Consulting,Hyderabad,Cybersecurity,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Silverline Consulting,Hyderabad,Cybersecurity,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Silverline Consulting,Hyderabad,Cybersecurity,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Silverline Consulting,Hyderabad,Cybersecurity,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+DataNest Analytics,Remote,Data Science,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+DataNest Analytics,Remote,Data Science,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+DataNest Analytics,Remote,Data Science,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+DataNest Analytics,Remote,Data Science,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Crafted Digital,Bengaluru,UI/UX Design,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+Crafted Digital,Bengaluru,UI/UX Design,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+Crafted Digital,Bengaluru,UI/UX Design,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+Crafted Digital,Bengaluru,UI/UX Design,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+Crafted Digital,Bengaluru,UI/UX Design,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+Crafted Digital,Bengaluru,UI/UX Design,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+Crafted Digital,Bengaluru,UI/UX Design,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+Crafted Digital,Bengaluru,UI/UX Design,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+Crafted Digital,Bengaluru,UI/UX Design,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+Crafted Digital,Bengaluru,UI/UX Design,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+Crafted Digital,Bengaluru,UI/UX Design,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+Crafted Digital,Bengaluru,UI/UX Design,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+SecureStack Systems,Noida,Cybersecurity,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+SecureStack Systems,Noida,Cybersecurity,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+SecureStack Systems,Noida,Cybersecurity,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+SecureStack Systems,Noida,Cybersecurity,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+SecureStack Systems,Noida,Cybersecurity,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+SecureStack Systems,Noida,Cybersecurity,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+SecureStack Systems,Noida,Cybersecurity,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+SecureStack Systems,Noida,Cybersecurity,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+SecureStack Systems,Noida,Cybersecurity,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+SecureStack Systems,Noida,Cybersecurity,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+SecureStack Systems,Noida,Cybersecurity,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+SecureStack Systems,Noida,Cybersecurity,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Python Developer Intern,Internship,"Python, Flask, Git",₹1.2–2.4 LPA,Fresher
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Full Stack Developer,Full-time,"Python, Flask, JavaScript, MySQL",₹5–9 LPA,1–3 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Data Analyst,Full-time,"SQL, Python, Power BI, Excel",₹4–8 LPA,0–2 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Machine Learning Intern,Internship,"Python, Pandas, Scikit-learn",₹1.5–2.6 LPA,Fresher
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Frontend Developer,Full-time,"HTML, CSS, JavaScript, React",₹4–8 LPA,1–3 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Java Developer,Full-time,"Java, Spring Boot, SQL",₹5–10 LPA,1–3 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,UI UX Design Intern,Internship,"Figma, Wireframing, UX Research",₹1–2 LPA,Fresher
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Cybersecurity Analyst,Full-time,"Networking, Linux, Security Basics",₹4–8 LPA,0–2 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Cloud Engineering Intern,Internship,"Linux, AWS, Python",₹1.5–2.5 LPA,Fresher
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Business Analyst,Full-time,"Excel, SQL, Documentation",₹4–7 LPA,1–2 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,QA Automation Engineer,Full-time,"Python, Selenium, API Testing",₹4–8 LPA,1–3 years
+AgriNext Solutions,Coimbatore,AI & Machine Learning,Content Strategist,Part-time,"Writing, SEO, Research",₹2–4 LPA,0–2 years

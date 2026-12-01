@@ -1,0 +1,23 @@
+-- UHL Careers database setup. Sample employers and vacancies are fictional demo records.
+CREATE DATABASE IF NOT EXISTS uhl_careers CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE uhl_careers;
+SET FOREIGN_KEY_CHECKS=0;
+DROP TABLE IF EXISTS notifications; DROP TABLE IF EXISTS interviews; DROP TABLE IF EXISTS applications; DROP TABLE IF EXISTS job_listings; DROP TABLE IF EXISTS categories; DROP TABLE IF EXISTS users;
+SET FOREIGN_KEY_CHECKS=1;
+CREATE TABLE users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(120) NOT NULL, email VARCHAR(160) NOT NULL UNIQUE, password_hash VARCHAR(255) NOT NULL, role VARCHAR(20) NOT NULL DEFAULT 'candidate', phone VARCHAR(30), location VARCHAR(120), skills TEXT, experience VARCHAR(100), education VARCHAR(180), company VARCHAR(180), company_logo VARCHAR(255), created_at DATETIME DEFAULT CURRENT_TIMESTAMP, INDEX ix_users_email (email), INDEX ix_users_role (role)) ENGINE=InnoDB;
+CREATE TABLE categories (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100) NOT NULL UNIQUE) ENGINE=InnoDB;
+CREATE TABLE job_listings (id INT AUTO_INCREMENT PRIMARY KEY, employer_id INT NOT NULL, category_id INT, title VARCHAR(160) NOT NULL, description TEXT NOT NULL, skills_required TEXT, location VARCHAR(120), job_type VARCHAR(50) DEFAULT 'Full-time', salary VARCHAR(100), is_active BOOLEAN DEFAULT TRUE, created_at DATETIME DEFAULT CURRENT_TIMESTAMP, CONSTRAINT fk_jobs_employer FOREIGN KEY (employer_id) REFERENCES users(id), CONSTRAINT fk_jobs_category FOREIGN KEY (category_id) REFERENCES categories(id), INDEX ix_jobs_active_created (is_active, created_at), INDEX ix_jobs_title (title), INDEX ix_jobs_location (location)) ENGINE=InnoDB;
+CREATE TABLE applications (id INT AUTO_INCREMENT PRIMARY KEY, candidate_id INT NOT NULL, job_id INT NOT NULL, resume_filename VARCHAR(255) NOT NULL, cover_note TEXT, status VARCHAR(30) DEFAULT 'Applied', applied_at DATETIME DEFAULT CURRENT_TIMESTAMP, CONSTRAINT uq_candidate_job UNIQUE (candidate_id, job_id), CONSTRAINT fk_app_candidate FOREIGN KEY (candidate_id) REFERENCES users(id), CONSTRAINT fk_app_job FOREIGN KEY (job_id) REFERENCES job_listings(id), INDEX ix_app_candidate (candidate_id), INDEX ix_app_job (job_id), INDEX ix_app_status (status)) ENGINE=InnoDB;
+CREATE TABLE interviews (id INT AUTO_INCREMENT PRIMARY KEY, application_id INT NOT NULL, scheduled_at DATETIME NOT NULL, meeting_note VARCHAR(500), status VARCHAR(30) DEFAULT 'Scheduled', created_at DATETIME DEFAULT CURRENT_TIMESTAMP, CONSTRAINT fk_interview_application FOREIGN KEY (application_id) REFERENCES applications(id), INDEX ix_interview_scheduled (scheduled_at)) ENGINE=InnoDB;
+CREATE TABLE notifications (id INT AUTO_INCREMENT PRIMARY KEY, user_id INT NOT NULL, message VARCHAR(500) NOT NULL, is_read BOOLEAN DEFAULT FALSE, created_at DATETIME DEFAULT CURRENT_TIMESTAMP, CONSTRAINT fk_notification_user FOREIGN KEY (user_id) REFERENCES users(id), INDEX ix_notifications_user_read (user_id,is_read)) ENGINE=InnoDB;
+INSERT INTO categories(name) VALUES ('Software Development'),('Data Science'),('AI & Machine Learning'),('Web Development'),('Cybersecurity'),('UI/UX Design'),('Database');
+-- Fictional catalogue records only. Password hashes are deliberately not provided; create real accounts in the UI.
+INSERT INTO users(name,email,password_hash,role,location,company) VALUES
+('Northstar Labs Hiring Team','demo+northstarlabs@uhlcareers.local','!sample-account-disabled!','recruiter','Bengaluru','Northstar Labs'),
+('Mosaic Finance Hiring Team','demo+mosaicfinance@uhlcareers.local','!sample-account-disabled!','recruiter','Mumbai','Mosaic Finance'),
+('CloudHarbor Hiring Team','demo+cloudharbor@uhlcareers.local','!sample-account-disabled!','recruiter','Remote','CloudHarbor');
+INSERT INTO job_listings(employer_id,category_id,title,description,skills_required,location,job_type,salary,is_active) VALUES
+(1,1,'Python Developer Intern','Fictional sample vacancy for demonstration. Assist with Python services, testing and documentation.','Python, Flask, Git','Bengaluru','Internship','₹1.2–2.4 LPA',1),
+(1,4,'Full Stack Developer','Fictional sample vacancy. Build and maintain responsive web features with the product team.','Python, Flask, JavaScript, MySQL','Bengaluru','Full-time','₹5–9 LPA',1),
+(2,2,'Data Analyst','Fictional sample vacancy. Prepare datasets, SQL queries and clear reporting dashboards.','SQL, Python, Power BI, Excel','Mumbai','Full-time','₹4–8 LPA',1),
+(3,7,'Database Intern','Fictional sample vacancy. Support relational schema design, query testing and data quality.','MySQL, SQL, Python','Remote','Internship','₹1.5–2.5 LPA',1);
